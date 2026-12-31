@@ -269,11 +269,20 @@
         ]
       ]
     },
-    "next_part": 1,
+    "next_part": 2,
     "playlist_id": null,
-    "video_ids": []
+    "video_ids": [
+      "LpGcxdOg4VM"
+    ]
   },
-  "history": [],
+  "history": [
+    {
+      "title": "Midnight Floor Five | Part 1 😱 #Shorts",
+      "video_id": "LpGcxdOg4VM",
+      "part": 1,
+      "date": "2026-12-31T09:37:40.193801+00:00"
+    }
+  ],
   "last_slot": "",
   "used_titles": []
 }
