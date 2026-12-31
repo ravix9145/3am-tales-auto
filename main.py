@@ -555,7 +555,7 @@ def render(series,part_no):
 def youtube_client():
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
-    creds=Credentials(None,refresh_token=env_clean('YT_REFRESH_TOKEN'),client_id=env_clean('YT_CLIENT_ID'),client_secret=env_clean('YT_CLIENT_SECRET'),token_uri='https://oauth2.googleapis.com/token',scopes=['https://www.googleapis.com/auth/youtube.upload','https://www.googleapis.com/auth/youtube.force-ssl'])
+    creds=Credentials(None,refresh_token=env_clean('YT_REFRESH_TOKEN'),client_id=env_clean('YT_CLIENT_ID'),client_secret=env_clean('YT_CLIENT_SECRET'),token_uri='https://oauth2.googleapis.com/token',scopes=['https://www.googleapis.com/auth/youtube.upload'])
     return build('youtube','v3',credentials=creds)
 
 def check_login():
