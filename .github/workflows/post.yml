@@ -1,41 +1,58 @@
 name: Post Horror Short
+
 on:
   schedule:
     - cron: "30 7 * * *"
     - cron: "0 14 * * *"
     - cron: "0 17 * * *"
+    - cron: "45 7 * * *"
+    - cron: "15 14 * * *"
+    - cron: "15 17 * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: post-horror-short
   cancel-in-progress: false
+
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - run: unzip -o 3am-tales-auto-final.zip -x state.json ".github/*"
-      - uses: actions/setup-python@v5
+      - name: Download repo files
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
-      - uses: actions/cache@v4
+      - name: Cache voice model
+        uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: kokoro-model-v1
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
-      - run: pip install -r requirements.txt
-      - run: python main.py
+      - name: Install free video tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+      - name: Install Python tools
+        run: pip install -r requirements.txt
+      - name: Make and post next story part
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      - run: |
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python main.py
+      - name: Save story part state
+        if: always()
+        run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
           git add state.json
-          git diff --cached --quiet || git commit -m "Posted one Short"
+          git diff --cached --quiet || git commit -m "Update story part state"
           git push
