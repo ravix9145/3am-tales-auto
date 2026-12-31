@@ -1,1 +1,279 @@
-{"current_series": null, "history": [], "last_slot": "", "used_titles": []}
+{
+  "current_series": {
+    "series": {
+      "title": "Midnight Floor Five",
+      "parts": [
+        [
+          {
+            "location": "lift",
+            "action": "stand",
+            "speaker": "hero",
+            "dialogue": "Floor five?",
+            "prop_text": "PART 1",
+            "ghost": 0
+          },
+          {
+            "location": "lift",
+            "action": "phone_closeup",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "Get out now.",
+            "ghost": 0
+          },
+          {
+            "location": "lift",
+            "action": "scared",
+            "speaker": "hero",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "corridor",
+            "action": "walk",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 0
+          },
+          {
+            "location": "corridor",
+            "action": "look_back",
+            "speaker": "friend",
+            "dialogue": "Hurry up.",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "corridor",
+            "action": "run",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "bedroom",
+            "action": "hide",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "bedroom",
+            "action": "ghost_closeup",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          }
+        ],
+        [
+          {
+            "location": "bedroom",
+            "action": "sit",
+            "speaker": "hero",
+            "dialogue": "It was just a dream.",
+            "prop_text": "PART 2",
+            "ghost": 0
+          },
+          {
+            "location": "bedroom",
+            "action": "sleep_phone",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 0
+          },
+          {
+            "location": "corridor",
+            "action": "knock",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "corridor",
+            "action": "walk",
+            "speaker": "mother",
+            "dialogue": "Open the door.",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "corridor",
+            "action": "stand",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "bedroom",
+            "action": "duplicate",
+            "speaker": "duplicate",
+            "dialogue": "She is not outside.",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "bedroom",
+            "action": "scared",
+            "speaker": "hero",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          },
+          {
+            "location": "bedroom",
+            "action": "ghost_closeup",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          }
+        ],
+        [
+          {
+            "location": "bathroom",
+            "action": "mirror",
+            "speaker": "hero",
+            "dialogue": "Stop following me.",
+            "prop_text": "PART 3",
+            "ghost": 0
+          },
+          {
+            "location": "bathroom",
+            "action": "duplicate",
+            "speaker": "duplicate",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "bathroom",
+            "action": "hide",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "staircase",
+            "action": "run",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "staircase",
+            "action": "fall",
+            "speaker": "hero",
+            "dialogue": "Help me!",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "staircase",
+            "action": "point",
+            "speaker": "ghost",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          },
+          {
+            "location": "street",
+            "action": "stand",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "EXIT",
+            "ghost": 3
+          },
+          {
+            "location": "street",
+            "action": "ghost_closeup",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          }
+        ],
+        [
+          {
+            "location": "station",
+            "action": "sit",
+            "speaker": "hero",
+            "dialogue": "I escaped.",
+            "prop_text": "PART 4",
+            "ghost": 0
+          },
+          {
+            "location": "station",
+            "action": "phone_closeup",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "Look behind you.",
+            "ghost": 0
+          },
+          {
+            "location": "station",
+            "action": "look_back",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 1
+          },
+          {
+            "location": "station",
+            "action": "stand",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "corridor",
+            "action": "walk",
+            "speaker": "hero",
+            "dialogue": "No way.",
+            "prop_text": "",
+            "ghost": 2
+          },
+          {
+            "location": "corridor",
+            "action": "duplicate",
+            "speaker": "duplicate",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          },
+          {
+            "location": "corridor",
+            "action": "scared",
+            "speaker": "none",
+            "dialogue": "",
+            "prop_text": "",
+            "ghost": 3
+          },
+          {
+            "location": "corridor",
+            "action": "ghost_closeup",
+            "speaker": "hero",
+            "dialogue": "Like and subscribe.",
+            "prop_text": "",
+            "ghost": 3
+          }
+        ]
+      ]
+    },
+    "next_part": 1,
+    "playlist_id": null,
+    "video_ids": []
+  },
+  "history": [],
+  "last_slot": "",
+  "used_titles": []
+}
