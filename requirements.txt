@@ -1,0 +1,6 @@
+requests
+Pillow
+numpy
+kokoro
+google-api-python-client
+google-auth
