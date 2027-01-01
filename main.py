@@ -30,16 +30,13 @@ def load_state():
 def save_state(state):
     STATE_FILE.write_text(json.dumps(state,indent=2,ensure_ascii=False),encoding='utf-8')
 
-def current_slot():
-    """Return today's latest IST slot if this scheduled run is within 70 minutes."""
-    now=datetime.now(IST)
-    best=None
-    for hh,mm in SLOTS:
-        slot=now.replace(hour=hh,minute=mm,second=0,microsecond=0)
-        delta=(now-slot).total_seconds()/60
-        if 0<=delta<=70:
-            best=slot.strftime('%Y-%m-%d-%H:%M')
-    return best
+def current_slot(now=None):
+    """Next slot if within 15 min (early trigger), else most recent slot however late."""
+    now=now or datetime.now(IST)
+    cands=[(now-timedelta(days=d)).replace(hour=h,minute=m,second=0,microsecond=0) for d in (-1,0,1) for h,m in SLOTS]
+    upcoming=[x for x in cands if 0<(x-now).total_seconds()<=15*60]
+    if upcoming: return min(upcoming).strftime('%Y-%m-%d-%H:%M')
+    return max(x for x in cands if x<=now).strftime('%Y-%m-%d-%H:%M')
 
 def env_clean(name):
     return os.environ.get(name,'').strip().strip('"').strip("'").strip()
@@ -610,9 +607,8 @@ def notify(text):
 def main():
     state=load_state(); state.setdefault('used_titles',[]); state.setdefault('history',[])
     event=os.environ.get('GITHUB_EVENT_NAME','manual')
-    slot=None
+    slot=current_slot()
     if event=='schedule' and os.environ.get('DRY_RUN')!='1':
-        slot=current_slot()
         if not slot:
             print('Scheduled run outside posting window. Skipping duplicate/late run.'); return
         if state.get('last_slot')==slot:
