@@ -269,11 +269,12 @@
         ]
       ]
     },
-    "next_part": 3,
+    "next_part": 4,
     "playlist_id": null,
     "video_ids": [
       "LpGcxdOg4VM",
-      "yutXnhfnDIo"
+      "yutXnhfnDIo",
+      "4YHWBCE6A-A"
     ]
   },
   "history": [
@@ -288,8 +289,14 @@
       "video_id": "yutXnhfnDIo",
       "part": 2,
       "date": "2026-12-31T14:30:50.392080+00:00"
+    },
+    {
+      "title": "Midnight Floor Five | Part 3 😱 #Shorts",
+      "video_id": "4YHWBCE6A-A",
+      "part": 3,
+      "date": "2027-01-01T14:03:54.629574+00:00"
     }
   ],
-  "last_slot": "",
+  "last_slot": "2027-01-01-19:30",
   "used_titles": []
 }
