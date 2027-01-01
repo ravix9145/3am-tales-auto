@@ -2,12 +2,18 @@ name: Post Horror Short
 
 on:
   schedule:
-    - cron: "30 7 * * *"
-    - cron: "0 14 * * *"
-    - cron: "0 17 * * *"
-    - cron: "45 7 * * *"
-    - cron: "15 14 * * *"
-    - cron: "15 17 * * *"
+    - cron: "22 7 * * *"
+    - cron: "32 7 * * *"
+    - cron: "42 7 * * *"
+    - cron: "52 7 * * *"
+    - cron: "52 13 * * *"
+    - cron: "2 14 * * *"
+    - cron: "12 14 * * *"
+    - cron: "22 14 * * *"
+    - cron: "52 16 * * *"
+    - cron: "2 17 * * *"
+    - cron: "12 17 * * *"
+    - cron: "22 17 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,6 +30,8 @@ jobs:
     steps:
       - name: Download repo files
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
